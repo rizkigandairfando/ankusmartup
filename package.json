@@ -1,0 +1,12 @@
+{
+  "name": "finsight-business-analytics",
+  "version": "2.0.0",
+  "private": true,
+  "description": "FINSIGHT multi-user financial analytics for Vercel",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
